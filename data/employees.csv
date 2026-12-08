@@ -1,0 +1,41 @@
+employee_id,name,department,role,designation,approval_limit_inr,bank_account,ifsc_code,email,status
+EMP-001,Isha Bhat,Finance,EXECUTIVE,CFO,1000000.0,910000000001,ICIC0001001,isha.bhat@meridian-precision.example,ACTIVE
+EMP-002,Aditi Joshi,Finance,EXECUTIVE,VP Finance,1000000.0,910000000002,SBIN0001002,aditi.joshi@meridian-precision.example,ACTIVE
+EMP-003,Gaurav Joshi,Finance,EXECUTIVE,Finance Controller,500000.0,910000000003,AXIS0001003,gaurav.joshi@meridian-precision.example,ACTIVE
+EMP-004,Bhavna Nair,Procurement,EXECUTIVE,Head of Procurement,500000.0,910000000004,KKBK0001004,bhavna.nair@meridian-precision.example,ACTIVE
+EMP-005,Vidya Deshmukh,IT,MANAGER,IT Manager,50000.0,910000000005,HDFC0001005,vidya.deshmukh@meridian-precision.example,ACTIVE
+EMP-006,Divya Chatterjee,Admin,MANAGER,Admin Manager,50000.0,910000000006,ICIC0001006,divya.chatterjee@meridian-precision.example,ACTIVE
+EMP-007,Pranav Nair,Sales,MANAGER,Sales Manager,50000.0,910000000007,SBIN0001007,pranav.nair@meridian-precision.example,ACTIVE
+EMP-008,Chirag Kapoor,Finance,MANAGER,Finance Manager,50000.0,910000000008,AXIS0001008,chirag.kapoor@meridian-precision.example,ACTIVE
+EMP-009,Vidya Menon,Procurement,MANAGER,Procurement Manager,50000.0,910000000009,KKBK0001009,vidya.menon@meridian-precision.example,ACTIVE
+EMP-010,Deepak Subramanian,Engineering,MANAGER,Engineering Manager,50000.0,910000000010,HDFC0001010,deepak.subramanian@meridian-precision.example,ACTIVE
+EMP-011,Pranav Kulkarni,Operations,MANAGER,Operations Manager,50000.0,910000000011,ICIC0001011,pranav.kulkarni@meridian-precision.example,ACTIVE
+EMP-012,Sakshi Patel,IT,MANAGER,IT Manager,50000.0,910000000012,SBIN0001012,sakshi.patel@meridian-precision.example,ACTIVE
+EMP-013,Harish Nair,Admin,MANAGER,Admin Manager,250000.0,910000000013,AXIS0001013,harish.nair@meridian-precision.example,ACTIVE
+EMP-014,Priya Chatterjee,Sales,MANAGER,Sales Manager,250000.0,910000000014,KKBK0001014,priya.chatterjee@meridian-precision.example,ACTIVE
+EMP-015,Meera Singh,Finance,MANAGER,Finance Manager,250000.0,910000000015,HDFC0001015,meera.singh@meridian-precision.example,ACTIVE
+EMP-016,Rahul Iyer,Procurement,MANAGER,Procurement Manager,250000.0,910000000016,ICIC0001016,rahul.iyer@meridian-precision.example,ACTIVE
+EMP-017,Varun Iyer,Engineering,STAFF,Engineering Specialist,25000.0,910000000017,SBIN0001017,varun.iyer@meridian-precision.example,ACTIVE
+EMP-018,Manish Bhat,Operations,STAFF,Operations Specialist,25000.0,910000000018,AXIS0001018,manish.bhat@meridian-precision.example,ACTIVE
+EMP-019,Rohan Kapoor,IT,STAFF,IT Specialist,25000.0,910000000019,KKBK0001019,rohan.kapoor@meridian-precision.example,ACTIVE
+EMP-020,Nikhil Subramanian,Admin,STAFF,Admin Specialist,25000.0,910000000020,HDFC0001020,nikhil.subramanian@meridian-precision.example,ACTIVE
+EMP-021,Sameer Mehta,Sales,STAFF,Sales Specialist,25000.0,910000000021,ICIC0001021,sameer.mehta@meridian-precision.example,ACTIVE
+EMP-022,Divya Sen,Finance,STAFF,Finance Specialist,25000.0,910000000022,SBIN0001022,divya.sen@meridian-precision.example,ACTIVE
+EMP-023,Arjun Desai,Procurement,STAFF,Procurement Specialist,25000.0,910000000023,AXIS0001023,arjun.desai@meridian-precision.example,ACTIVE
+EMP-024,Gaurav Patel,Engineering,STAFF,Engineering Specialist,25000.0,910000000024,KKBK0001024,gaurav.patel@meridian-precision.example,ACTIVE
+EMP-025,Aditi Deshmukh,Operations,STAFF,Operations Specialist,25000.0,910000000025,HDFC0001025,aditi.deshmukh@meridian-precision.example,ACTIVE
+EMP-026,Suresh Gupta,IT,STAFF,IT Specialist,25000.0,910000000026,ICIC0001026,suresh.gupta@meridian-precision.example,ACTIVE
+EMP-027,Sakshi Sharma,Admin,STAFF,Admin Specialist,25000.0,910000000027,SBIN0001027,sakshi.sharma@meridian-precision.example,ACTIVE
+EMP-028,Rohan Agarwal,Sales,STAFF,Sales Specialist,25000.0,910000000028,AXIS0001028,rohan.agarwal@meridian-precision.example,ACTIVE
+EMP-029,Pranav Verma,Finance,STAFF,Finance Specialist,25000.0,910000000029,KKBK0001029,pranav.verma@meridian-precision.example,ACTIVE
+EMP-030,Akash Agarwal,Procurement,STAFF,Procurement Specialist,25000.0,910000000030,HDFC0001030,akash.agarwal@meridian-precision.example,ACTIVE
+EMP-031,Tanvi Rao,Engineering,STAFF,Engineering Specialist,25000.0,910000000031,ICIC0001031,tanvi.rao@meridian-precision.example,ACTIVE
+EMP-032,Aditi Reddy,Operations,STAFF,Operations Specialist,25000.0,910000000032,SBIN0001032,aditi.reddy@meridian-precision.example,ACTIVE
+EMP-033,Suresh Sen,IT,STAFF,IT Specialist,25000.0,910000000033,AXIS0001033,suresh.sen@meridian-precision.example,ACTIVE
+EMP-034,Kavita Gupta,Admin,STAFF,Admin Specialist,25000.0,910000000034,KKBK0001034,kavita.gupta@meridian-precision.example,ACTIVE
+EMP-035,Suresh Agarwal,Sales,STAFF,Sales Specialist,25000.0,910000000035,HDFC0001035,suresh.agarwal@meridian-precision.example,ACTIVE
+EMP-036,Gaurav Sen,Finance,STAFF,Finance Specialist,25000.0,910000000036,ICIC0001036,gaurav.sen@meridian-precision.example,ACTIVE
+EMP-037,Vidya Rao,Procurement,STAFF,Procurement Specialist,25000.0,910000000037,SBIN0001037,vidya.rao@meridian-precision.example,ACTIVE
+EMP-038,Aarav Chatterjee,Engineering,STAFF,Engineering Specialist,25000.0,910000000038,AXIS0001038,aarav.chatterjee@meridian-precision.example,ACTIVE
+EMP-039,Nisha Joshi,Operations,STAFF,Operations Specialist,25000.0,910000000039,KKBK0001039,nisha.joshi@meridian-precision.example,ACTIVE
+EMP-040,Tanvi Agarwal,IT,STAFF,IT Specialist,25000.0,910000000040,HDFC0001040,tanvi.agarwal@meridian-precision.example,ACTIVE
